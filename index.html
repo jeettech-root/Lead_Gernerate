@@ -1,0 +1,121 @@
+<!doctype html><html lang="en-AU"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sunwise | Solar & battery guidance for Australian homes</title>
+<style>
+@font-face{font-family:Manrope;src:url(font.woff2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding:25px}body{margin:0;background:#fdfcf6;color:#113e33;font:500 16px/1.6 Manrope,sans-serif}header,main,section,footer{width:min(89%,1280px);margin:auto}header,nav,.brand,a,button,.actions,.badge,footer{display:flex;align-items:center}header,footer{justify-content:space-between;height:92px}a,button{color:inherit;text-decoration:none;font:750 15px Manrope;gap:12px;cursor:pointer}button,.btn{border:1px solid #164438;border-radius:40px;background:transparent;padding:16px 24px;justify-content:center}button:hover,.btn:hover{box-shadow:0 4px 12px #103d3320;transform:translateY(-2px)}nav{gap:38px}nav a:hover,footer a:hover{text-decoration:underline}.brand{font-size:30px;letter-spacing:-1.7px;font-weight:850;gap:9px}.dark{background:#103e32;color:white;padding:13px 22px}.yellow{background:#ffcf47;border-color:#ffcf47}.actions{gap:13px;flex-wrap:wrap}img{width:20px}.dark img{filter:invert(1)}main{display:grid;grid-template-columns:49% 51%;align-items:center;padding:39px 0 74px}figure{margin:0;position:relative}.photo{display:block;width:100%;height:clamp(450px,36vw,535px);object-fit:cover;border-radius:32px}.badge{position:absolute;bottom:26px;left:26px;background:white;border-radius:18px;padding:16px 21px;gap:14px;box-shadow:0 8px 25px #102b2522}.badge small{display:block;font-size:13px;color:#50645e}.icon{width:50px;height:50px;border-radius:50%;background:#dff1df;padding:11px}.label{display:flex;align-items:center;gap:9px;font-size:12px;letter-spacing:1.65px;text-transform:uppercase;font-weight:850;color:#24624b}.label img{width:23px}h1,h2,h3,p{margin:0}h1{font-size:clamp(48px,5.05vw,74px);letter-spacing:-.058em;line-height:1.08;margin:23px 0}em{font:italic 1.13em/.97 Georgia,serif;color:#288158;letter-spacing:-.055em}p{color:#49615a}main p{font-size:clamp(17px,1.35vw,20px);max-width:min(90%,485px);margin-bottom:31px}.note{display:flex;align-items:center;gap:8px;font-size:13px;color:#49615a;margin-top:19px}.note img{width:16px}.wash{background:#edf4eb;padding:62px 0 72px}h2{font-size:clamp(33px,3.3vw,52px);line-height:1.15;letter-spacing:-.05em;text-align:center}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}article{padding:34px;background:#fff;border-radius:24px}article:nth-child(2) img.icon{background:#fff0bd}h3{font-size:26px;letter-spacing:-1px;margin:10px 0}article button{margin-top:24px}#privacy,#faq{max-width:800px;padding:70px 0;text-align:center}#privacy p{margin-top:20px}#faq{padding-top:20px;text-align:left}#faq h2{margin-bottom:28px}details{border-bottom:1px solid #ccd9cf;padding:20px 0}summary{cursor:pointer;font-weight:750;list-style:none;display:flex;justify-content:space-between}summary:after{content:'+'}details[open] summary:after{content:'−'}details p{padding-top:12px}footer{border-top:1px solid #ccd9cf}
+dialog{border:none;border-radius:22px;width:min(92%,470px);padding:32px;color:inherit}dialog::backdrop{background:#082a24a8}dialog h3{margin:0 30px 12px 0;line-height:1.25}dialog p,form{font-size:14px}label{display:block;margin:15px 0;font-weight:700}input,select{display:block;width:100%;padding:12px;border:1px solid #abbdb4;border-radius:10px;font:inherit;color:inherit;background:white}input[type=checkbox]{width:20px;height:20px;float:left;margin:2px 10px 10px 0;accent-color:#184832}#close,#menu{border:none;padding:8px}#close{position:absolute;right:14px;top:14px}#menu{display:none}
+@media(max-width:1100px){.actions button{padding:14px;font-size:14px}nav{gap:18px}main{grid-template-columns:51% 49%}}
+@media(max-width:950px){nav{display:none}#menu{display:flex}nav.open{display:grid;position:absolute;top:74px;background:#fff;z-index:2;width:89%;padding:22px;border-radius:16px;box-shadow:0 10px 25px #143e3220}header{height:76px;gap:10px}header .dark{margin-left:auto}.brand{font-size:24px}main,.grid{grid-template-columns:1fr}main{gap:32px;padding:32px 0 45px}main p{max-width:580px}h1{font-size:clamp(40px,10vw,68px)}.photo{height:min(65vw,445px)}.wash{padding:42px 0}.badge{bottom:14px;left:14px;padding:10px 14px;font-size:14px}.badge .icon{width:40px;height:40px;padding:8px}}
+@media(max-width:520px){.actions{display:grid}.dark{padding:11px 14px;font-size:13px}.brand svg{width:32px}.brand{gap:4px}.label{font-size:10px}.note{font-size:12px}article{padding:24px}dialog{padding:24px}}
+</style>
+<style>
+body{background:#fcfaf3}#app{overflow:hidden;min-height:100svh}button{transition:.25s}button img{width:21px}.scene{height:100svh;min-height:570px;position:relative;overflow:hidden;background:#14332c;perspective:1000px;color:white;text-align:center}
+.top{position:absolute;top:0;left:0;width:100%;padding:26px 5%;display:flex;justify-content:space-between;align-items:center;z-index:4;background:linear-gradient(#091e2280,transparent)}
+.top button,.top>a:last-child{color:white;border:1px solid #fff8;border-radius:40px;padding:10px 19px;background:#10282155;backdrop-filter:blur(12px)}
+.front,.inside,.shade,.copy,.world{position:absolute;inset:0}
+.front{transform-style:preserve-3d}
+.inside,.world{background:url(lobby.webp) center/cover}
+.inside{transform:translateZ(-650px);transition:transform 2.5s ease-in-out}
+.enter .inside{transform:translateZ(0)}
+.shade{background:linear-gradient(#03160e14,#051f1a73 42%,#0a211e77 63%,#061e1838)}
+.copy{display:grid;place-content:center;justify-items:center;padding:16px;transition:.45s}
+.copy h1{font-size:clamp(45px,6.5vw,104px);text-shadow:0 3px 26px #00191366;margin:0 0 38px;font-weight:750}
+.copy em,.world em{color:#ffe095}
+.copy button{color:#12362f;font-size:18px;padding:19px 36px;gap:20px;box-shadow:0 6px 30px #0003}
+.caption{position:absolute;bottom:5%;width:100%;letter-spacing:2px;text-transform:uppercase;font-size:11px;font-weight:800}
+.enter .copy,.enter .shade,.enter .top,.enter .caption{opacity:0;pointer-events:none}
+.enter .front{transform:translateZ(970px);transition:transform 2.3s .27s cubic-bezier(.55,.04,.73,.75)}
+.portal{position:absolute;overflow:hidden}
+.panel{position:absolute;top:0;width:50%;height:100%;background-image:url(outside.webp);background-repeat:no-repeat;transition:transform 1.45s .25s ease-in-out}
+.panel:last-child{right:0}
+.enter .panel:first-child{transform:translateX(-101%)}.enter .panel:last-child{transform:translateX(101%)}
+.world{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:85px 3% 24px;gap:22px;background-image:linear-gradient(#06261da6,#0b231a50,#101e16aa),url(lobby.webp)}
+.world .yellow{color:#103e32}.scene:has(.guide){height:auto;min-height:100svh}.world:has(.guide){position:relative;min-height:100svh;padding-top:100px}.world h1{font-size:clamp(36px,4.4vw,74px);margin:0}.world p{color:white;margin-top:10px}
+.doors{display:flex;justify-content:center;gap:1.25vw;width:100%;perspective:1100px}
+.door{position:relative;padding:0;border:5px solid #333c36;background:#fbefcc;border-radius:3px;width:min(12vw,185px);height:clamp(215px,21vw,340px);box-shadow:0 13px 18px #0004;perspective:800px;color:white}
+.leaf{position:absolute;inset:0;transform-origin:left;transition:transform .72s;background:linear-gradient(120deg,#ffffff22,transparent 60%),linear-gradient(#133e39ec,#16443cf2),url(lobby.webp) center/cover;border:2px solid #daa769;display:flex;align-items:center;flex-direction:column;padding:25% 5px 0;gap:15px;font-size:clamp(14px,1.22vw,20px)}
+.leaf img{filter:brightness(0) invert(1);width:32px}.leaf:after{content:'';position:absolute;right:7%;top:69%;height:16%;width:5px;background:linear-gradient(90deg,#a5753e,#ffe0a0,#b48c54);border-radius:8px}
+.door:hover .leaf{transform:rotateY(-17deg)}.door.open .leaf{transform:rotateY(-95deg)}.pair .door{width:min(40vw,235px)}.pair{gap:5vw}.pair .leaf{padding:14% 10px 0}
+.guide{max-width:800px;width:92%;background:#fffdf6;color:#113e33;padding:clamp(22px,4vw,54px);border-radius:26px;text-align:left;animation:appear .6s}
+.guide h1{font-size:clamp(30px,4vw,50px)}.guide p{color:#36564c;margin:16px 0}.guide button{margin-top:22px}
+@keyframes appear{from{opacity:0;translate:0 18px}}
+.page{max-width:920px;padding:36px 0 80px;animation:appear .5s}.page h1{margin:12px 0 30px}.page article{margin:12px 0;padding:24px}.page h3{margin:0 0 7px;font-size:21px}.page .photo{height:300px}.page .actions{margin-top:26px}
+@media(max-width:850px){.doors{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 6px}.door{width:100%;height:180px;border-width:3px}.leaf{padding:22px 3px 0;font-size:13px;gap:9px}.leaf img{width:25px}.pair{display:flex}.pair .door{height:240px}.world{gap:14px}.top{padding:16px 4%}.top button,.top>a:last-child{padding:9px 11px;font-size:13px}.scene:has(.world){height:auto;min-height:100svh}.world{position:relative;min-height:100svh}.world p{font-size:14px}.world>.btn{font-size:13px;padding:14px}.copy h1{font-size:clamp(38px,10vw,60px)}}
+@media(max-width:380px){.doors:not(.pair){grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<div id="app"></div>
+<dialog><button id="close" aria-label="Close"><img src="x.svg" alt=""></button><h3></h3><p id="info">Pilot only. Use sample details. No quotes or appointments will be arranged yet.</p>
+<form><label>What do you need?<select name="system"><option>Solar and battery</option><option>Solar</option><option>Battery</option><option>Unsure</option></select></label><label>Australian postcode<input name="postcode" inputmode="numeric" required pattern="[0-9]{4}" maxlength="4"></label><label>First name<input name="name" required maxlength="80" pattern=".*\S.*"></label><label>Email address<input name="email" type="email" required maxlength="254" pattern=".+@.+\..+"></label><label><input type="checkbox" required>I agree that Sunwise may store my details and email me about this enquiry only. No third-party sharing.</label><button class="yellow">Save enquiry →</button><p role="alert"></p></form></dialog>
+<script>
+const pick=s=>document.querySelector(s),d=pick('dialog'),f=pick('form'),info=pick('#info'),intro=info.textContent,title=pick('dialog h3'),submit=pick('form button')
+let path
+pick('#close').onclick=()=>d.close()
+function bindForms(){document.querySelectorAll('[data-path]').forEach(b=>b.onclick=()=>{
+path=b.dataset.path;title.textContent=b.textContent.replace('→','');info.textContent=intro;f.hidden=false;f.reset();pick('[role=alert]').textContent='';d.showModal()
+})
+}
+f.onsubmit=async e=>{
+e.preventDefault();submit.disabled=true
+try{
+const r=await fetch('/enquiries',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...Object.fromEntries(new FormData(f)),path,consent:pick('[type=checkbox]').checked})})
+if(!r.ok)throw Error()
+const {id}=await r.json()
+f.hidden=true;title.textContent='Enquiry saved';info.textContent='Your '+(path==='quotes'?'quote comparison':'expert consultation')+' request was saved in the pilot. No details were shared. Reference '+id.slice(0,8)+'.'
+}catch{pick('[role=alert]').textContent='Unable to confirm your enquiry. Check your details and connection.'}finally{submit.disabled=false}
+}
+const app=pick('#app'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
+const logo='<a class="brand" href="#"><svg width="43" height="42" viewBox="0 0 44 42" fill="none" stroke-width="4" stroke-linecap="round"><path stroke="#efa912" d="M22 3v5M8 9l4 4M36 9l-4 4M3 21h4M37 21h4"/><path fill="#ffc53c" d="M11 23a11 11 0 0 1 22 0"/><path stroke="#176148" d="M4 29q8-5 18-1t18-1M10 36q5-3 12 0t12 0"/></svg>Sunwise</a>'
+const rooms=['Solar Systems','Battery Solutions','Get Free Quote','Compare Products','Our Projects','Company Story','Contact Us','Collect free quotes from verified retailers','Exclusive service']
+const icons=['panels-top-left','battery-charging','scroll-text','scale','house','book-open','mail','files','headset']
+const pages=[
+[['Start with your bill','Find your average daily use in kWh and check when you use power. Shift flexible loads such as hot water or pool pumps into daylight hours to use more of your own generation.'],['Check the roof','Ask for a panel layout showing orientation, seasonal shade and access. Compare estimated annual output in kWh for the same address. Panel capacity in kW is a peak rating.'],['Review the proposal','Check inverter limits, network export conditions, switchboard work and the final installed price after eligible incentives. Ask who supports the workmanship warranty.']],
+[['Size storage for evenings','Compare evening consumption with spare solar energy available to charge a battery. Use a full year of interval data where possible.'],['Capacity and power','Usable kWh tells you how much energy is available. Continuous kW determines how many appliances can run together. Allow for conversion losses.'],['Plan for outages','Confirm which circuits will have backup, whether solar recharges during an outage and what extra hardware is required. Have an installer check location, clearances and compatibility.']],
+[],
+[['Panels','Compare total array size, annual yield estimates, shade response and product warranty. Ask for exact model numbers.'],['Inverters','Compare continuous AC output, independent roof inputs, monitoring fees and battery compatibility. Check whether backup requires extra equipment.'],['Batteries','Compare usable capacity, continuous power, round-trip efficiency and warranted throughput. Divide the full installed cost by usable kWh for a first comparison.'],['Whole system','Use the same electricity rates and consumption assumptions for every quote. Include metering, switchboard and backup costs.']],
+[['Illustrative designs','These are planning examples. We have no verified completed installations to publish yet.'],['Daytime household','A 6.6 kW array of 15 × 440 W panels could supply daytime cooling and hot water. Check roof space, network limits and winter production first.'],['Evening household','A home importing 8 kWh overnight could investigate a 10 kWh usable battery. Check whether enough excess generation remains to recharge it in winter.']],
+[['Why Sunwise exists','One solar enquiry can lead to calls from many retailers. We want Australian homeowners to choose who contacts them and understand the equipment before committing.'],['Two ways to get help','Compare up to three offers yourself or choose a dedicated adviser to work through system design, negotiation and installation.'],['Where we are today','This is a pilot. Retailer verification, adviser appointments and commercial arrangements are still being developed. No details go to providers.']],
+[['Enquiry desk','Choose the quote team for a system comparison or the advisory team for help with a proposal. Use sample details only. This pilot records requests without sending email or arranging calls.'],['What to prepare','Have your postcode, typical daily consumption and any existing inverter model handy. Keep account numbers and identity documents private.']],
+[['Tell us what you need','Choose solar, battery storage or both. Only your postcode is needed for location.'],['Approve each introduction','The planned service will show up to three retailer matches. You decide which retailers may contact you before any details are released.'],['Compare on equal terms','Check model numbers, annual generation, full installation costs and warranty support. The pilot saves test requests only. No retailers are connected.']],
+[['Your dedicated solar adviser','Start with a review of your electricity use, roof, existing equipment and budget. Identify which upgrades make financial sense.'],['Product selection and negotiation','Your adviser will compare designs and warranty terms, check exclusions and negotiate a written price with the installer.'],['Installation and handover','Review the installation schedule, commissioning documents and monitoring setup. Adviser allocation is planned for launch. The pilot only saves test enquiries.']]
+]
+function sceneNav(link,label){return '<div class="top">'+logo+'<a href="#'+link+'">'+label+' →</a></div>'}
+function fit(){
+const front=pick('.front')
+if(!front)return
+const w=front.clientWidth,h=front.clientHeight,W=Math.max(w,h*1672/941),H=W*941/1672,x=(w-W*.36)/2,y=h/2-H*.15,r=w-x,b=y+H*.43
+pick('.facade').style.clipPath='polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,'+[x,y,r,y,r,b,x,b,x,y].map(n=>n+'px').join(' ').replace(/(px [^ ]+px) /g,'$1,')+')'
+Object.assign(pick('.portal').style,{left:x+'px',top:y+'px',width:W*.36+'px',height:H*.43+'px'})
+document.querySelectorAll('.panel').forEach((el,i)=>{el.style.backgroundSize=W+'px '+H+'px';el.style.backgroundPosition=(-W*(.32+i*.18))+'px '+(-H*.35)+'px'})
+}
+addEventListener('resize',fit)
+let timer
+function show(){
+ clearTimeout(timer)
+ const route=location.hash.slice(1),id=Number(route.slice(4))
+ app.inert=false
+ if(route==='guide'){
+ app.innerHTML='<div class="scene">'+sceneNav('','Entrance')+'<div class="world"><div class="guide"><h1>Know about solar and batteries before investing</h1><p><b>Solar makes electricity during daylight.</b> Start with your power bill and check how much energy you use while the sun is out.</p><p><b>A battery shifts energy to later.</b> Check your evening use, spare daytime production and whether you need blackout protection.</p><p><b>Before signing</b>, compare total installed costs, savings assumptions, warranties and installer credentials.</p><a class="btn yellow" href="#reception">Continue to reception →</a></div></div></div>'
+ }else if(route==='reception'||route==='services'||route==='room2'){
+ const pair=route!=='reception'
+ app.innerHTML='<div class="scene">'+sceneNav(pair?'reception':'guide',pair?'Reception':'Solar guide')+'<div class="world"><div><h1>'+(pair?'Choose your service':'Welcome to reception')+'</h1><p>'+(pair?'Compare offers yourself or get dedicated support.':'Select a room to explore our centre.')+'</p></div><div class="doors '+(pair?'pair':'')+'">'+(pair?[7,8]:[0,1,2,3,4,5,6]).map(i=>'<button class="door" data-room="'+i+'"><span class="leaf"><img src="'+icons[i]+'.svg" alt="">'+rooms[i]+'</span></button>').join('')+'</div>'+(pair?'':'<a class="btn yellow" href="#services">Australian Smart Solar Centre →</a>')+'</div></div>'
+ document.querySelectorAll('.door').forEach(el=>el.onclick=()=>{
+ const box=el.getBoundingClientRect(),world=pick('.world')
+ el.classList.add('open')
+ app.inert=true
+ if(!reduce.matches)world.animate([{transform:'translateZ(0)'},{transform:'translateZ(880px) translate('+ (innerWidth/2-box.x-box.width/2)+'px,'+(innerHeight/2-box.y-box.height/2)+'px)'}],{duration:1150,easing:'ease-in-out',fill:'forwards'})
+ timer=setTimeout(()=>location.hash='room'+el.dataset.room,reduce.matches?0:1120)
+ })
+ }else if(/^room[0-8]$/.test(route)){
+ app.innerHTML='<header>'+logo+'<a href="#reception">← Reception</a></header><main class="page" style="display:block"><a href="#services" class="label">Australian Smart Solar Centre →</a><h1>'+rooms[id]+'</h1>'+(id===4?'<img class="photo" src="home.webp" alt="Illustrative solar home">':'')+pages[id].map(([a,b])=>'<article><h3>'+a+'</h3><p>'+b+'</p></article>').join('')+'<div class="actions">'+(id===7||id===8||id===6?([7,8].filter(i=>id===6||i===id).map(i=>'<button class="yellow" data-path="'+(i===7?'quotes':'expert')+'">'+(i===7?'Request free quotes':'Request an adviser')+'</button>').join('')):'<a class="btn yellow" href="#services">Explore services →</a>')+'<a class="btn" href="centre.html#privacy">Privacy & FAQs</a></div></main>'
+ bindForms()
+ }else{
+ app.innerHTML='<div class="scene">'+sceneNav('reception','Skip intro')+'<div class="inside"></div><div class="front"><div class="facade" style="position:absolute;inset:0;background:url(outside.webp) center/cover"></div><div class="portal"><div class="panel"></div><div class="panel"></div></div></div><div class="shade"></div><div class="copy"><h1>Welcome to Australia&#39;s<br><em>Smart Solar Centre</em></h1><button class="yellow"><img src="door-open.svg" alt="">Open Door<img src="move-right.svg" alt=""></button></div><div class="caption">Solar &nbsp; • &nbsp; Batteries &nbsp; • &nbsp; Independent guidance</div></div>'
+ fit()
+ pick('.copy button').onclick=()=>{app.inert=true;pick('.scene').classList.add('enter');timer=setTimeout(()=>location.hash='guide',reduce.matches?0:2570)}
+ }
+ scrollTo({top:0,behavior:'instant'})
+ const heading=pick('h1');heading.tabIndex=-1;heading.style.outline='none';heading.focus({preventScroll:true})
+}
+addEventListener('hashchange',show)
+show()
+</script></html>
